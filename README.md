@@ -37,7 +37,7 @@ Install the Humantic AI sales skills from
 https://github.com/humantic-ai-inc/HumanticAI-Sales-Skills
 
 Check that repo, add it as a plugin marketplace, and install the
-humantic-sales-skills plugin so all seven skills are available to me.
+humantic-ai plugin so all seven skills are available to me.
 Then list the seven skill names.
 ```
 
@@ -59,6 +59,21 @@ working on.
 ## Connect Humantic AI
 
 The skills use Humantic AI for the read on each person, the account research and the buying signals. Connect it once with the step-by-step [setup guide](docs/setup-humantic.md).
+
+## What this plugin runs and sends
+
+- **One remote MCP server:** `https://mcp.humantic.ai/mcp`, run by Humantic AI, Inc. and declared in `.mcp.json`. Sign-in is OAuth 2.0; the plugin stores no credentials.
+- **What Claude sends to it:** only what a request needs, such as a company name or domain, a LinkedIn URL, a work email, a person's name and company, notes you ask Claude to add to a profile, or an email draft you ask Claude to rewrite.
+- **What it doesn't do:** it runs no local code, hooks or scripts, reads no files on your computer, and sends nothing anywhere else. It never sends email; it only drafts.
+- **Where data lives:** profiles, reports and drafts are stored in your Humantic AI workspace. Humantic AI builds them from publicly available professional and company information. Anyone can opt out at https://humantic.ai/optout.
+- Privacy policy: https://humantic.ai/privacy · Terms: https://humantic.ai/tos · Support: help@humantic.ai
+
+Install in Claude Code:
+
+```
+/plugin marketplace add humantic-ai-inc/HumanticAI-Sales-Skills
+/plugin install humantic-ai@humantic-ai
+```
 
 ## Prefer single prompts?
 
