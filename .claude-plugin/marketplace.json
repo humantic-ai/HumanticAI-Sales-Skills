@@ -1,22 +1,32 @@
 {
   "name": "humantic-ai",
   "description": "Sales skills from Humantic AI for sellers using an AI assistant.",
-  "owner": { "name": "Humantic AI", "url": "https://humantic.ai" },
+  "owner": {
+    "name": "Humantic AI",
+    "url": "https://humantic.ai"
+  },
   "metadata": {
     "description": "Sales skills from Humantic AI for sellers using an AI assistant."
   },
   "plugins": [
     {
-      "name": "humantic-sales-skills",
+      "name": "humantic-ai",
       "source": "./",
-      "displayName": "Sales Skills",
-      "description": "Seven sales skills from Humantic AI: buyer read, meeting prep, pursuit plan, prospecting, sales email, buying committee and expansion play.",
-      "version": "1.1.0",
-      "author": { "name": "Humantic AI", "url": "https://humantic.ai" },
+      "displayName": "Humantic AI",
+      "description": "Buyer intelligence for sellers. Connects Claude to Humantic AI for account research, people research, buyer signals and personalized email, and adds seven sales skills that use it: buyer read, meeting prep, pursuit plan, prospecting, sales email, buying committee and expansion play.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Humantic AI",
+        "url": "https://humantic.ai"
+      },
       "homepage": "https://humantic.ai",
       "repository": "https://github.com/humantic-ai-inc/HumanticAI-Sales-Skills",
       "license": "MIT",
-      "keywords": ["sales", "humantic", "buyer intelligence"]
+      "keywords": [
+        "sales",
+        "humantic",
+        "buyer intelligence"
+      ]
     }
   ]
 }
