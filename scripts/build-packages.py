@@ -10,13 +10,18 @@ Outputs
   dist/humantic-sales-skills-copilot.zip   Microsoft Copilot Cowork plugin (all seven)
   dist/humantic-sales-skills-chatgpt.zip   OpenAI plugin for ChatGPT desktop (all seven)
   dist/humantic-sales-skills-claude.zip    Claude plugin for an organisation upload (all seven)
+
+It also copies the skills into claude-plugin/skills/, the folder submitted to the
+Claude Directory. Edit skills in skills/, then run this script and commit both.
 """
+import shutil
 import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
 DIST = ROOT / "dist"
+CLAUDE_PLUGIN_SKILLS = ROOT / "claude-plugin" / "skills"
 FIXED_TIME = (2026, 1, 1, 0, 0, 0)  # stable zips, so unchanged skills give unchanged files
 
 
@@ -74,6 +79,15 @@ def main():
         for d in skills:
             for f in skill_files(d):
                 add(z, f, f"skills/{d.name}/{f.relative_to(d).as_posix()}")
+
+    # Claude Directory plugin folder: same skills, Markdown only
+    if CLAUDE_PLUGIN_SKILLS.exists():
+        shutil.rmtree(CLAUDE_PLUGIN_SKILLS)
+    for d in skills:
+        for f in skill_files(d):
+            dest = CLAUDE_PLUGIN_SKILLS / d.name / f.relative_to(d)
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(f, dest)
 
     print(f"Built packages for {len(skills)} skills in {DIST.relative_to(ROOT)}/")
 
