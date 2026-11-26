@@ -1,0 +1,24 @@
+{
+  "name": "humantic-ai",
+  "displayName": "Humantic AI",
+  "version": "2.0.0",
+  "description": "Buyer intelligence for sellers. Connects Claude to Humantic AI for account research, people research, buyer signals and personalized email, and adds seven sales skills that use it: buyer read, meeting prep, pursuit plan, prospecting, sales email, buying committee and expansion play.",
+  "author": {
+    "name": "Humantic AI, Inc.",
+    "email": "help@humantic.ai",
+    "url": "https://humantic.ai"
+  },
+  "homepage": "https://humantic.ai",
+  "privacyPolicyUrl": "https://humantic.ai/privacy",
+  "repository": "https://github.com/humantic-ai/HumanticAI-Sales-Skills",
+  "license": "MIT",
+  "keywords": [
+    "sales",
+    "buyer intelligence",
+    "account research",
+    "meeting prep",
+    "prospecting",
+    "sales email",
+    "buying committee"
+  ]
+}
