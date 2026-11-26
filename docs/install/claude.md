@@ -17,7 +17,7 @@ Install the Humantic AI sales skills from
 https://github.com/humantic-ai-inc/HumanticAI-Sales-Skills
 
 Check that repo, add it as a plugin marketplace, and install the
-humantic-sales-skills plugin so all seven skills are available to me.
+humantic-ai plugin so all seven skills are available to me.
 Then list the seven skill names and tell me one thing each is good for.
 
 If you cannot install it yourself here, say so and walk me through
@@ -43,7 +43,7 @@ doing it, one step at a time.
 
 ```text
 /plugin marketplace add humantic-ai-inc/HumanticAI-Sales-Skills
-/plugin install humantic-sales-skills@humantic-ai
+/plugin install humantic-ai@humantic-ai
 ```
 
 ---
